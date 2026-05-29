@@ -1,0 +1,28 @@
+# ============ Basic Settings ============
+gpu: 4
+object_dir: /media/disk3/wenzhuang/Data/dexgraspnet
+demo_dir: /media/disk3/wenzhuang/dexgraspnet-data
+obj_test_list: splits/vis_obj.txt
+filtered_demo_dir: /media/disk3/wenzhuang/DexGraspNet/data/dataset
+summary: ~/wenzhuang/summary/v4
+
+# ============ Evaluation Settings ============
+num_tests: 0
+num_envs: 10
+half_traj: true
+traj_len: 75
+max_steps: 200
+
+# ============ Model Settings ============
+use_v4: true  # Use GraspNetV4 (eval4.py) instead of eval3.py
+checkpoint_dir: ./checkpoints/v4_parallel
+eval_model_name: graspnet_v4_parallel_noOCO_best
+model_type: 'oco'
+
+# ============ GraspNetV4 Architecture ============
+hidden_dim: 256
+oco_points: 1000
+oco_feat_dim: 4
+
+# ============ Evaluation Mode ============
+use_hco_only: false  # Set to true to evaluate HCO branch only (no point cloud)

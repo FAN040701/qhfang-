@@ -1,0 +1,10 @@
+C:\Users\lvwen\anaconda3\envs\isaaclab\lib\site-packages\h5py\__init__.py:36: UserWarning: h5py is running against HDF5 1.14.4 when it was built against 1.14.6, this may cause problems
+  _warn(("h5py is running against HDF5 {0} when it was built against {1}, "
+Traceback (most recent call last):
+  File "D:\Internship\2025_Spring\grasp-dev\test\test_grasp.py", line 111, in <module>
+    main()
+  File "D:\Internship\2025_Spring\grasp-dev\test\test_grasp.py", line 105, in main
+    run_simulation_for_object(obj_code)
+  File "D:\Internship\2025_Spring\grasp-dev\test\test_grasp.py", line 38, in run_simulation_for_object
+    raise FileNotFoundError(f"Scale file not found for object {obj_code} at {scale_path}")
+FileNotFoundError: Scale file not found for object !OBJ_CODE! at D:\Internship\2025_Spring\Data\dexgraspnet\!OBJ_CODE!\scale.npy

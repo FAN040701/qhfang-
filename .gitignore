@@ -1,0 +1,74 @@
+# Python / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Training / experiment outputs
+wandb/
+lightning_logs/
+logs/
+log/
+*.log
+output/
+outputs/
+validate_output/
+vis_info/
+tmp/
+experiments/
+ckpt/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Datasets and large artifacts (code-only repo)
+data/
+Data/
+dataset/
+graspdata/
+trajectory_data/
+meshdata/
+dexgraspnet-data/
+meshdata/
+graspdata/
+ready.zip
+trajectory_data.zip
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.h5
+*.pkl
+*.npy
+*.bin
+
+# Simulation vendor trees (not project source)
+isaacsim/
+isaacsim-5.0/
+isaacgym/
+
+# 3D / scene assets (meshes, USD)
+assets/usd/
+assets/meshes/
+*.usd
+*.usda
+*.usdc
+*.obj
+*.stl
+*.ply
+*.glb
+*.gltf
+*.fbx
+
+# Nested git metadata
+**/.git/

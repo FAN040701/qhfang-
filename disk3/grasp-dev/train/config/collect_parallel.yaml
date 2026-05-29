@@ -1,0 +1,26 @@
+# Configuration for parallel data collection
+# Usage: python run_collect_parallel.py --config config/collect_parallel.yaml
+
+# GPU settings
+gpus: "4,5,6"  # Comma-separated list of GPU IDs
+
+# Collection parameters
+total_objects: 1500     # Total number of new objects to collect
+num_demos: 160          # Number of demonstrations per object
+num_envs: 20            # Number of parallel environments per GPU
+traj_len: 75            # Trajectory length for each demonstration
+
+# Storage settings
+half: false              # Use bfloat16 to save storage space
+
+# Directory paths
+demo_dir: "/media/disk3/wenzhuang/dexgraspnet-data"
+dataset_dir: "/media/disk3/wenzhuang/Data/dexgraspnet"
+save_dir: "/media/disk4/wenzhuang/trajectory_data"
+splits_dir: "./splits"
+# resume: null
+resume: "/media/disk4/wenzhuang/trajectory_data/run_20260125_132226"
+
+# Debug options
+dry_run: false          # Print commands without executing
+launch_delay: 30        # Seconds to wait between launching each GPU process

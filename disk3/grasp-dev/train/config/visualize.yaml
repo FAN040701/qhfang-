@@ -1,0 +1,10 @@
+gpu: 3
+object_dir: /media/disk3/wenzhuang/Data/dexgraspnet
+demo_dir: /media/disk3/wenzhuang/dexgraspnet-data
+obj_test_list: splits/vis_obj.txt
+num_envs: 10
+filtered_demo_dir: /media/disk3/wenzhuang/DexGraspNet/data/dataset
+num_tests: 0
+checkpoint_dir: ./checkpoints/noOCO
+eval_model_name: model_noOCO_best
+summary: ~/wenzhuang/summary

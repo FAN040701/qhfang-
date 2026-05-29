@@ -1,0 +1,27 @@
+# ============ Basic Settings ============
+gpu: 6
+dataset_path: /media/disk2/wenzhuang/trajectory_data
+trajectory: trajectory_450_obj.pt
+save_dir: ./checkpoints/v4
+model_name: graspnet_v4
+
+# ============ Training Hyperparameters ============
+batch_size: 512
+lr: 1e-4
+weight_decay: 1e-5
+epochs: 200
+noise_scale: 0.001
+grad_clip: 1.0
+num_workers: 4
+
+# ============ GraspNetV4 Architecture ============
+hidden_dim: 256
+oco_points: 1000
+oco_feat_dim: 4
+oco_dropout: 0.3
+
+# ============ Misc ============
+half: false
+save_best_only: false
+wandb_project: 'grasp-training'
+wandb_name: 'graspnet-v4'
